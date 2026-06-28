@@ -1,0 +1,13 @@
+# Git
+.git
+.gitignore
+
+# CI / 文档 / 构建产物，运行时镜像不需要
+.github
+AriaNg
+README.md
+LICENSE
+*.md
+
+# 本地杂项
+.DS_Store
