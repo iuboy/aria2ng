@@ -1,5 +1,5 @@
 # ---- builder: 下载并解压 AriaNg ----
-FROM alpine:3.20 AS builder
+FROM alpine:3.24 AS builder
 
 ARG NG_VERSION=1.3.14
 
@@ -11,7 +11,7 @@ RUN apk add --no-cache unzip ca-certificates && \
     rm /tmp/AriaNg.zip
 
 # ---- runtime: 最小化镜像，仅含 darkhttpd + 静态文件 ----
-FROM alpine:3.20
+FROM alpine:3.24
 
 ARG NG_VERSION=1.3.14
 ENV NG_VERSION=${NG_VERSION}
